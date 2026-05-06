@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Thomas_Storry_Task7.1P_9.1P_SIT305</string>
+    <string-array name="categories">
+        <item>Electronics</item>
+        <item>Pets</item>
+        <item>Wallets</item>
+        <item>Keys</item>
+        <item>Clothing</item>
+        <item>Other</item>
+    </string-array>
+    <string-array name="categories_filter">
+        <item>All</item>
+        <item>Electronics</item>
+        <item>Pets</item>
+        <item>Wallets</item>
+        <item>Keys</item>
+        <item>Clothing</item>
+        <item>Other</item>
+    </string-array>
+</resources>
